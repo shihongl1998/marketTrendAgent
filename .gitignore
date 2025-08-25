@@ -193,3 +193,16 @@ Thumbs.db
 *.temp
 *.log
 logs/
+
+#
+.env
+*.html
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.ico
+*.webp
